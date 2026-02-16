@@ -1,0 +1,27 @@
+<html>
+<title>Practical-2</title>
+<body bgcolor="Sky Blue">
+<h1>Tanvi Bansod </h1>
+<h2>CS25122</h2>
+<ol>
+<li>Tanvi</li>
+<li>Pallavi</li>
+<li>Aman</li>
+<li>Yogaji</li>
+</ol>
+<ul>
+<li>Tanvi, Pallavi</li>
+<li>Babita, Ridhi</li>
+</ul>
+<dd>
+<dt> User Information</dt>
+<dd>WELCOME to my WEB</dd>
+</dd>
+<h1 alisn="Center">
+<a href="WELCOME.html"><h4>WELCOME</h4></a>
+<img src="C:\Users\LENOVO\OneDrive\Desktop\Lord.webp">
+</hr>
+<marquee>WELL COME TO MY WEB PAGE
+<marquee direction="left">
+<marquee scrolldelay="300ms">
+</html>
